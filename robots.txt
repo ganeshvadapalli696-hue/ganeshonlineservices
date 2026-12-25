@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ganeshvadapalli696-hue.github.io/ganeshonlineservices/sitemap.xml
