@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply – Ganesh Online Services</title>
+<link rel="canonical" href="https://ganeshvadapalli696-hue.github.io/ganeshonlineservices/apply.html">
+<style>
+:root{--blue:#0b3d91;--orange:#f47b20;--bg:#f4f7fb;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans Telugu','Segoe UI',Arial,sans-serif;background:var(--bg);color:#1c2430;line-height:1.55}
+header{background:linear-gradient(135deg,#0b3d91,#1565c0);color:#fff;text-align:center;padding:24px 16px}
+header h1{font-size:1.5rem}
+main{max-width:560px;margin:0 auto;padding:20px 16px 40px}
+form{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(11,61,145,.08)}
+label{display:block;font-weight:700;margin:14px 0 6px;color:var(--blue)}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-radius:10px;font-size:1rem;font-family:inherit}
+textarea{min-height:90px}
+button{width:100%;margin-top:20px;padding:14px;border:none;border-radius:10px;background:#25d366;color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer}
+.note{margin-top:12px;font-size:.9rem;color:#6b7280;text-align:center}
+.back{display:block;text-align:center;margin-top:18px;color:var(--blue);text-decoration:none}
+</style>
+</head>
+<body>
+<header><h1>Apply – Ganesh Online Services</h1></header>
+<main>
+<form id="f">
+<label for="name">Name / పేరు</label>
+<input id="name" required placeholder="Mee peru">
+<label for="phone">Phone / ఫోన్ నంబర్</label>
+<input id="phone" type="tel" required placeholder="10 digit number">
+<label for="service">Service / సేవ</label>
+<select id="service">
+<option>Voter ID Card</option>
+<option>PAN Card</option>
+<option>Aadhaar Card</option>
+<option>Bus Ticket</option>
+<option>Train Ticket</option>
+<option>Driving Licence</option>
+<option>Job Application</option>
+<option>Other Service</option>
+</select>
+<label for="details">Details / వివరాలు</label>
+<textarea id="details" placeholder="Mee pani gurinchi koncham cheppandi"></textarea>
+<button type="submit">💬 WhatsApp lo send chey</button>
+</form>
+<p class="note">Send cheste WhatsApp lo Ganesh ki message velthundi — 9390446335</p>
+<a class="back" href="index.html">← Home</a>
+</main>
+<script>
+var p=new URLSearchParams(location.search);var s=p.get('service');if(s){document.getElementById('service').value=s;}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('name').value.trim(),ph=document.getElementById('phone').value.trim(),sv=document.getElementById('service').value,dt=document.getElementById('details').value.trim();
+var t='Hi Ganesh Online Services, APPLY:\nService: '+sv+'\nName: '+n+'\nPhone: '+ph+(dt?'\nDetails: '+dt:'');
+window.location.href='https://wa.me/919390446335?text='+encodeURIComponent(t);});
+</script>
+</body>
+</html>
